@@ -1,15 +1,12 @@
 # GrupoGastro
 
-Apps internos do grupo gastronômico (cozinha industrial, Masseria, Villa da Pizza).
+Índice dos apps internos do grupo gastronômico (cozinha industrial, Masseria, Villa da Pizza). Cada app tem seu próprio repositório.
 
-## Apps
-
-| Pasta | App | Publicado em | Banco |
+| App | Repositório | Publicado em | Banco |
 |---|---|---|---|
-| `rendimento-cozinha/` | Registro diário de rendimento (limpeza/desossa, cocção, custo por kg útil) | https://rendimento-cozinha.vercel.app | Supabase, projeto `rendimento-cozinha` (plano gratuito) |
+| Rendimento da Cozinha — registro diário de rendimento (limpeza/desossa, cocção, custo por kg útil) | [frainerrafael-cloud/rendimento-cozinha](https://github.com/frainerrafael-cloud/rendimento-cozinha) | https://rendimento-cozinha.vercel.app | Supabase, projeto `rendimento-cozinha` (plano gratuito) |
 
-### Observações — rendimento-cozinha
-- Site estático (HTML + `config.js` + service worker para uso offline).
-- `config.js` contém só a URL do projeto e a chave **publishable** do Supabase (pública por natureza).
-- Plano gratuito do Supabase pausa o projeto após ~7 dias sem uso. Se o app mostrar "Sem internet" com a internet funcionando: Supabase → projeto `rendimento-cozinha` → **Resume project**.
-- Código recuperado do site publicado em 28/11/2026 (os arquivos originais não estavam versionados).
+## Rendimento da Cozinha — notas
+- A Vercel publica automaticamente a pasta `web/` a cada alteração na branch `main` do repositório do app.
+- A estrutura do banco está em `supabase/` no repositório do app.
+- O plano gratuito do Supabase pausa o projeto após ~7 dias sem uso. Se o app mostrar "Sem internet" com a internet funcionando: Supabase → projeto `rendimento-cozinha` → **Resume project**.
